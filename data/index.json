@@ -1,0 +1,147 @@
+{
+    "projects": [
+        {
+            "id": 1,
+            "title": "Expense Tracker",
+            "description": "A web app to log income and expense to keep track of finances.",
+            "technologies": ["Vue.js", "CSS"],
+            "github": "https://github.com/zubairmoerat/Expense_Tracker/tree/main",
+            "link": "https://expense-tracker-rosy-ten.vercel.app/",
+            "image": "https://iili.io/KCq3uGS.th.jpg"
+        },
+        {
+            "id": 2,
+            "title": "Weather App",
+            "description": "A simple UI-design weather app to keep track of the weather. Data is pulled from a free hosted weather API.",
+            "technologies": ["HTML", "CSS", "JavaScript"],
+            "github": "https://github.com/zubairmoerat/Weather_App",
+            "link": "https://weather-app-blond-psi-76.vercel.app/",
+            "image": "https://iili.io/KCqn5WG.th.jpg"
+        },
+        {
+            "id": 3,
+            "title": "To-Do List",
+            "description": "A simple to-do list to track tasks.",
+            "technologies": ["HTML", "CSS", "JavaScript"],
+            "github": "https://github.com/zubairmoerat/todo",
+            "link": "https://todo-rho-seven-51.vercel.app/",
+            "image": "https://iili.io/KCq5RzN.th.jpg"
+        },
+        {
+            "id": 4,
+            "title": "Paw Care",
+            "description": "My first collaboration project. A full-stack eccomerce web app, I took charge of the backend code and database optimization.",
+            "technologies": ["Vue.js", "Bootstrap", "Node.js", "MySQL"],
+            "github": "https://github.com/zubairmoerat/Paw_Care",
+            "link": "https://pawcare-45bdc.web.app/",
+            "image": "https://iili.io/KCqMAaS.th.jpg"
+        },
+        {
+            "id": 5,
+            "title": "Portfolio",
+            "description": "My first portfolio. Simple single web page displaying my technical capabilities and achievements.",
+            "technologies": ["Vue.js", "Bootstrap"],
+            "github": "https://github.com/zubairmoerat/zubairmoeratport",
+            "link": "https://zubairmoeratport.vercel.app/",
+            "image": "https://iili.io/KCqOQ3b.th.jpg"
+        },
+        {
+            "id": 6,
+            "title": "WhatsApp Chatbot",
+            "description": "Secure payment system through WhatsApp. More than 10k active users",
+            "technologies": ["Node.js", "TypeScript", "AWS", "Prisma", "Docker"],
+            "github": "https://github.com/looptransport",
+            "link": "https://wa.me/27620746728?text=Sign%20Up",
+            "image": "https://iili.io/KCBLdtn.th.png"
+        },
+        {
+            "id": 7,
+            "title": "Loop Taxi",
+            "description": "Web page built for customers to make bookings.",
+            "technologies": ["React", "Ruby", "AWS", "SCSS"],
+            "github": "https://github.com/looptransport",
+            "link": "https://bookings.loopmobility.co.za/",
+            "image": "https://iili.io/KCC74wv.th.jpg"
+        },
+        {
+            "id": 8,
+            "title": "Loop Tap",
+            "description": "Point of sale mobile application, currently has 1k users.",
+            "technologies": ["Node.js","TypeScript","AWS","Prisma","Google Cloud"],
+            "github": "https://github.com/looptransport",
+            "link": "https://play.google.com/store/apps/details?id=com.wizzitdigital.emv.sdk.loop&hl=en_ZA",
+            "image": "https://iili.io/KCChXgj.th.jpg"
+        },
+        {
+            "id": 9,
+            "title": "ZarMediaGroup",
+            "description": "Out Reach website for engaging with my freelance clients.",
+            "technologies": ["Vue.js"],
+            "github": "https://github.com/zarmediagroup",
+            "link": "https://zarmediagroup.com/",
+            "image": "https://iili.io/qPXEMVp.th.jpg"
+        },
+        {
+            "id": 10,
+            "title": "ComplianceHub",
+            "description": "Compliance & Trust Software as a Service(SaaS) for business owner's.",
+            "technologies": ["Vue.js", "Node.js", "Prisma", "PostgreSQL", "TypeScript"],
+            "github": "https://github.com/zarmediagroup",
+            "link": "https://compliancehub-cfac7.web.app/",
+            "image": "https://iili.io/qPXIChu.th.jpg"
+        },
+        {
+            "id": 11,
+            "title": "A-Level Business Consultants Inc",
+            "description": "An accountant firms legal website with a backend for legal documetation intake and audit logs for various legal oblgations between client and provider.",
+            "technologies": ["Vue.js", "Node.js", "TypeScript", "Prisma", "PostgreSQL"],
+            "github": "https://github.com/zarmediagroup/A-Level_Business_Consultants_Inc",
+            "link": "https://a-level-business-consultants-inc.vercel.app/",
+            "image": "https://iili.io/qPGEifn.th.jpg"
+        },
+        {
+            "id": 12,
+            "title": "DR magerman",
+            "description": "Local Doctor's website.",
+            "technologies": ["Vue.js", "TypeScript"],
+            "github": "https://github.com/zarmediagroup/Dr-Magerman",
+            "link": "https://dr-magerman.vercel.app/",
+            "image": "https://iili.io/qPM5DS2.th.jpg"
+        },
+        {
+            "id": 13,
+            "title": "Medical mal-practice claims",
+            "description": "Designed and developed a lead-focused website for a South African medical-legal consultancy — featuring client intake forms, SEO-optimised content, and a fully responsive layout built to establish trust and drive enquiries.",
+            "technologies": ["Vue.js", "JavaScript"],
+            "github": "https://github.com/zarmediagroup/Dr-Magerman",
+            "link": "https://dr-magerman.vercel.app/",
+            "image": "https://iili.io/qPGtEdX.th.jpg"
+        },
+        {
+            "id": 14,
+            "title": "International Pantsula",
+            "description": "Local South African DJ's website to increase brand identity.",
+            "technologies": ["Wordpress"],
+            "link": "https://internationalpantsula.com/",
+            "image": "https://iili.io/qPMLsK7.th.jpg"
+        },
+        {
+            "id": 15,
+            "title": "Modulux",
+            "description": "Property design website for house designs in Cape Town, South Africa.",
+            "technologies": ["Next.js", "Supabase"],
+            "github": "https://github.com/zarmediagroup/Modulux",
+            "link": "https://moduluxproto.netlify.app/",
+            "image": "https://iili.io/qPViRyJ.th.jpg"
+        },
+        {
+            "id": 16,
+            "title": "Wave Crafters",
+            "description": "E-commerce platform for surfers to buy gear and check surf conditions for areas in South Africa.",
+            "technologies": ["React", "Node.js", "PostgreSQL", "Prisma"],
+            "github": "https://github.com/zubairmoerat/REACT2026",
+            "link": "https://wavecrafters-za.web.app/",
+            "image": "https://iili.io/qPW9wEG.th.jpg"
+        }
+    ]
+}
