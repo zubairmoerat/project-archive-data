@@ -96,8 +96,8 @@
             "description": "An accountant firms legal website with a backend for legal documetation intake and audit logs for various legal oblgations between client and provider.",
             "technologies": ["Vue.js", "Node.js", "TypeScript", "Prisma", "PostgreSQL"],
             "github": "https://github.com/zarmediagroup/A-Level_Business_Consultants_Inc",
-            "link": "https://a-level-business-consultants-inc.vercel.app/",
-            "image": "https://iili.io/qPGEifn.th.jpg"
+            "link": "https://www.alevelbusinessconsultants.co.za/",
+            "image": "https://iili.io/B4KVr0X.th.jpg"
         },
         {
             "id": 12,
